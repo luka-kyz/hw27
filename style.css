@@ -1,0 +1,40 @@
+.menu-navigation {
+position: relative;
+}
+.menu {
+position: absolute;
+background-color: rgba(197, 197, 197, 0.782);
+width: 300px;
+height: 400px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: space-between;
+transform: translate(-90%, 0);
+transition: transform 1s 500ms, display 1s 500ms ;
+}
+.menu:hover {
+ transform: translateX(0);
+}
+.menu-text {
+writing-mode: vertical-rl;
+color: white;
+}
+.menu-text:hover {
+color: brown;
+}
+.menu:hover .menu-text {
+display: none;
+}
+.menu-list {
+ gap: 7px;
+ margin-right: 50px;
+ margin-bottom: -210px;
+}
+.menu-item {
+padding-left: 15px;
+font-size: 20px;
+}
+.menu-item:hover {
+color: black;
+}
